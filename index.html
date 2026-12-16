@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>OpsCraft Tools — Free calculators for solo sellers &amp; freelancers</title>
+<meta name="description" content="Free, no-signup browser tools for solo businesses: break-even ROAS and net-payout calculators, Shopify/Stripe/PayPal fee math, freelance rate and quote-scope builders, and 8 ready-to-sell business file sets." />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://kws001122-cpu.github.io/" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="OpsCraft Tools" />
+<meta property="og:title" content="OpsCraft Tools — Free calculators for solo sellers &amp; freelancers" />
+<meta property="og:description" content="Break-even ROAS, fee and net-payout calculators, freelance rate and quote tools. Free, no signup, nothing stored." />
+<meta property="og:url" content="https://kws001122-cpu.github.io/" />
+<meta name="twitter:card" content="summary" />
+<meta name="theme-color" content="#12324f" />
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2312324f'/><text x='32' y='43' font-family='system-ui,sans-serif' font-size='30' font-weight='700' fill='%23d8f26a' text-anchor='middle'>O</text></svg>" />
+<style>
+  :root {
+    --ink: #14181f;
+    --ink-soft: #3d4655;
+    --muted: #6b7484;
+    --line: #e3e7ee;
+    --bg: #f6f7f9;
+    --card: #ffffff;
+    --accent: #12324f;
+    --accent-2: #1f6f5c;
+    --lime: #d8f26a;
+    --radius: 16px;
+    --shadow: 0 1px 2px rgba(16, 24, 40, .04), 0 8px 24px rgba(16, 24, 40, .06);
+  }
+  * { box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans KR", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+    overflow-wrap: break-word;
+  }
+  a { color: inherit; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
+
+  header.top {
+    border-bottom: 1px solid var(--line);
+    background: rgba(246, 247, 249, .9);
+    position: sticky; top: 0; z-index: 20;
+    backdrop-filter: saturate(180%) blur(12px);
+  }
+  .top-inner { display: flex; align-items: center; gap: 14px; height: 62px; }
+  .brand { display: flex; align-items: baseline; gap: 9px; text-decoration: none; }
+  .brand b { font-size: 17px; letter-spacing: -.02em; }
+  .brand span { font-size: 12px; color: var(--muted); }
+  .top-nav { margin-left: auto; display: flex; gap: 18px; }
+  .top-nav a { font-size: 14px; color: var(--ink-soft); text-decoration: none; padding: 6px 0; }
+  .top-nav a:hover { color: var(--ink); }
+
+  .hero { padding: 64px 0 40px; }
+  .eyebrow {
+    display: inline-block; font-size: 12px; letter-spacing: .12em; text-transform: uppercase;
+    color: var(--accent-2); background: #e8f3ee; border: 1px solid #cfe6dc;
+    padding: 5px 10px; border-radius: 999px; margin-bottom: 18px;
+  }
+  h1 { font-size: clamp(30px, 4.6vw, 46px); line-height: 1.16; letter-spacing: -.025em; margin: 0 0 16px; }
+  .hero p.lead { font-size: clamp(16px, 2.1vw, 19px); color: var(--ink-soft); max-width: 660px; margin: 0 0 26px; }
+  .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-block; text-decoration: none; font-weight: 600; font-size: 15px;
+    padding: 12px 20px; border-radius: 10px; border: 1px solid var(--accent);
+    background: var(--accent); color: #fff;
+  }
+  .btn.ghost { background: #fff; color: var(--accent); border-color: var(--line); }
+  .btn:hover { transform: translateY(-1px); }
+  .facts { display: flex; flex-wrap: wrap; gap: 8px 22px; margin-top: 26px; padding: 0; list-style: none; }
+  .facts li { font-size: 13.5px; color: var(--muted); }
+  .facts li::before { content: "✓ "; color: var(--accent-2); font-weight: 700; }
+
+  section { padding: 34px 0; }
+  h2 { font-size: clamp(22px, 2.8vw, 28px); letter-spacing: -.02em; margin: 0 0 6px; }
+  .section-sub { color: var(--muted); margin: 0 0 24px; font-size: 15px; }
+
+  .cards { display: grid; gap: 18px; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); }
+  .card {
+    background: var(--card); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 22px 22px 18px; box-shadow: var(--shadow); display: flex; flex-direction: column;
+  }
+  .card h3 { font-size: 19px; margin: 0 0 4px; letter-spacing: -.01em; }
+  .card .tag { font-size: 12px; color: var(--accent-2); font-weight: 600; letter-spacing: .04em; text-transform: uppercase; }
+  .card p { color: var(--ink-soft); font-size: 14.5px; margin: 8px 0 14px; }
+  .card ul { list-style: none; margin: 0 0 16px; padding: 0; }
+  .card li { border-top: 1px solid var(--line); }
+  .card li:first-child { border-top: 0; }
+  .card li a { display: flex; gap: 10px; justify-content: space-between; align-items: baseline; text-decoration: none; padding: 10px 0; font-size: 14.5px; }
+  .card li a span.t { color: var(--ink); font-weight: 550; }
+  .card li a span.d { color: var(--muted); font-size: 13px; text-align: right; }
+  .card li a:hover span.t { color: var(--accent-2); }
+  .card .go { margin-top: auto; font-size: 14px; font-weight: 600; color: var(--accent); text-decoration: none; }
+  .card .go::after { content: " →"; }
+
+  .note-callout {
+    background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 18px 20px; box-shadow: var(--shadow); font-size: 14.5px; color: var(--ink-soft);
+  }
+
+  footer {
+    margin-top: 26px; padding: 30px 0 44px; border-top: 1px solid var(--line);
+    background: #fbfcfd;
+  }
+  .foot-top { display: flex; flex-wrap: wrap; gap: 14px; justify-content: space-between; align-items: baseline; }
+  .foot-brand { font-weight: 700; letter-spacing: -.01em; }
+  .foot-contact { font-size: 14px; color: var(--ink-soft); }
+  .foot-contact a { color: var(--accent); text-decoration: none; }
+  .foot-note { font-size: 12.5px; color: var(--muted); margin: 10px 0 18px; }
+  .featured-badges { display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; }
+  .featured-badges a { text-decoration: none; display: inline-flex; align-items: center; }
+  .featured-badges img { display: block; }
+  .badges-label { font-size: 11.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--muted); margin: 0 0 10px; }
+  .copyright { font-size: 12px; color: var(--muted); margin-top: 22px; }
+
+  @media (max-width: 640px) {
+    .top-nav { display: none; }
+    .hero { padding: 42px 0 26px; }
+  }
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="wrap top-inner">
+    <a class="brand" href="/"><b>OpsCraft Tools</b><span>kws001122-cpu.github.io</span></a>
+    <nav class="top-nav" aria-label="Sections">
+      <a href="#opscraft">OpsCraft</a>
+      <a href="#rateproof">RateProof</a>
+      <a href="#note-catalog">Note Catalog</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <span class="eyebrow">Free tools · no signup</span>
+    <h1>Calculators a one-person business actually needs.</h1>
+    <p class="lead">
+      Three small, fast tools for solo sellers and freelancers: what an order really pays you,
+      the rate you must charge, and ready-made file sets you can sell as your own product.
+      Everything runs in the browser — no account, no email wall, nothing stored.
+    </p>
+    <div class="hero-actions">
+      <a class="btn" href="/opscraft-toolkit/calculator.html">Try the profit calculator</a>
+      <a class="btn ghost" href="/rateproof/scope-calculator.html">Quote with a scope buffer</a>
+    </div>
+    <ul class="facts">
+      <li>No signup</li>
+      <li>No data collected</li>
+      <li>Works on mobile</li>
+      <li>English &amp; 한국어</li>
+    </ul>
+  </div>
+
+  <section id="opscraft">
+    <div class="wrap">
+      <h2>OpsCraft — profit, fees &amp; cashflow</h2>
+      <p class="section-sub">For e-commerce and marketplace sellers who need the true number, not the sticker price.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="tag">OpsCraft Toolkit</span>
+          <h3>Profit, tax &amp; cashflow toolkit</h3>
+          <p>A solo seller's shelf of calculators plus an instant crypto checkout option for the paid packages.</p>
+          <ul>
+            <li><a href="/opscraft-toolkit/"><span class="t">Toolkit home</span><span class="d">overview &amp; packages</span></a></li>
+            <li><a href="/opscraft-toolkit/calculator.html"><span class="t">Break-even ROAS &amp; true margin</span><span class="d">free calculator</span></a></li>
+            <li><a href="/opscraft-toolkit/fee-calculator.html"><span class="t">Shopify · Stripe · PayPal fee calculator</span><span class="d">net payout</span></a></li>
+          </ul>
+          <a class="go" href="/opscraft-toolkit/">Open OpsCraft Toolkit</a>
+        </article>
+
+        <article class="card" id="rateproof">
+          <span class="tag">RateProof</span>
+          <h3>Freelance rates &amp; quotes</h3>
+          <p>Turns platform fees, payout fees and a tax reserve into the rate you must charge — then drafts the invoice.</p>
+          <ul>
+            <li><a href="/rateproof/"><span class="t">RateProof studio</span><span class="d">rate + USDC invoice</span></a></li>
+            <li><a href="/rateproof/scope-calculator.html"><span class="t">Quote &amp; scope-creep buffer</span><span class="d">free calculator</span></a></li>
+          </ul>
+          <a class="go" href="/rateproof/">Open RateProof</a>
+        </article>
+
+        <article class="card" id="note-catalog">
+          <span class="tag">Note Catalog</span>
+          <h3>8 business file sets</h3>
+          <p>Ready-made file sets for shops, academies, lodgings, salons, restaurants, cafés and personal brands —
+             zero upfront, 85 : 15 revenue split after sale. <em>(페이지는 한국어)</em></p>
+          <ul>
+            <li><a href="/note-catalog/"><span class="t">Note Catalog</span><span class="d">8종 파일 세트 · 카탈로그</span></a></li>
+          </ul>
+          <a class="go" href="/note-catalog/">Open Note Catalog</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap">
+      <div class="note-callout">
+        <strong>Built for one person.</strong> Every tool here assumes a solo operator: no dashboards to learn,
+        no team seats, no subscription. Open the page, get the number, close the tab.
+        Spotted a mistake or need a tool for a different payment channel? Write to
+        <a href="mailto:kws001122@gmail.com">kws001122@gmail.com</a>.
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="foot-top">
+      <span class="foot-brand">OpsCraft · RateProof · Note Catalog</span>
+      <span class="foot-contact">Contact: <a href="mailto:kws001122@gmail.com">kws001122@gmail.com</a></span>
+    </div>
+    <p class="foot-note">
+      Independent tools for solo sellers and freelancers. This page is the hub for the sites below.
+    </p>
+
+    <p class="badges-label">Listed in these directories</p>
+    <div class="featured-badges">
+      <a href="https://saascubes.com" target="_blank" rel="noopener" title="Listed on SaaS Cubes"><img src="https://saascubes.com/images/badges/badge-light.png" alt="Listed on SaaS Cubes" width="175" height="54" style="height:30px;width:auto" /></a>
+      <a href="https://showmebest.ai" target="_blank" rel="noopener"><img src="https://showmebest.ai/badge/feature-badge-white.webp" alt="Featured on ShowMeBestAI" width="104" height="26" /></a>
+      <a href="https://thesaasdir.com/product/opscraft?ref=badge" rel="dofollow"><img src="https://thesaasdir.com/badge/opscraft.svg" alt="Featured on TheSaaSDir" width="103" height="26" /></a>
+      <a href="https://saaslineup.com/product/opscraft?ref=badge" rel="dofollow"><img src="https://saaslineup.com/badge/opscraft.svg" alt="Featured on SaaSLineup" width="103" height="26" /></a>
+      <a href="https://indielineup.com/product/opscraft?ref=badge" rel="dofollow"><img src="https://indielineup.com/badge/opscraft.svg" alt="Featured on IndieLineup" width="103" height="26" /></a>
+      <a href="https://sumodir.com/item/opscraft" target="_blank" rel="dofollow"><img src="https://sumodir.com/badge.png" alt="Featured on SumoDir" width="96" height="26" /></a>
+      <a href="https://postmake.io" target="_blank" rel="noopener"><img src="https://postmake.io/postmake_badge_light.png" alt="Featured on the Postmake directory" width="82" height="26" /></a>
+      <a href="https://saasbison.com" target="_blank" rel="dofollow"><img src="https://saasbison.com/badge.png" alt="Featured on SaaSBison" width="96" height="26" /></a>
+      <a href="https://softwarecomoservicio.com"><img src="https://softwarecomoservicio.com/badge/badge-dark.svg" alt="Featured on Software Como Servicio" width="116" height="26" /></a>
+      <a href="https://www.aitoolzdir.com" target="_blank" rel="noopener">AI Toolz Dir</a>
+    </div>
+
+    <p class="copyright">© 2026 OpsCraft. Content on this hub is provided as-is for information; calculators give estimates, not tax or legal advice.</p>
+  </div>
+</footer>
+</body>
+</html>
